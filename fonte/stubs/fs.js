@@ -1,0 +1,15 @@
+const call=(o,a)=>window.__fs(JSON.stringify([o,a])).then(r=>JSON.parse(r));
+export const getFirestore=()=>({}); export const initializeFirestore=()=>({}); export const persistentLocalCache=()=>({}); export const persistentMultipleTabManager=()=>({});
+export const doc=(db,...s)=>({path:s.join('/'),id:s[s.length-1]});
+export const collection=(db,...s)=>({path:s.join('/')});
+export const where=(f,op,v)=>({f,op,v}); export const orderBy=()=>({}); export const limit=()=>({});
+export const query=(c,...k)=>({col:c,cons:k}); export const serverTimestamp=()=>Date.now();
+const snap=(p,d)=>({id:p.split('/').pop(),exists:()=>d!=null,data:()=>d,ref:{path:p}});
+export const getDoc=async r=>{const d=await call('get',[r.path]);return snap(r.path,d)}; export const getDocFromServer=getDoc;
+export const setDoc=async(r,d,o)=>{await call('set',[r.path,JSON.parse(JSON.stringify(d)),!!(o&&o.merge)])};
+export const updateDoc=async(r,d)=>{await call('set',[r.path,JSON.parse(JSON.stringify(d)),true])};
+export const deleteDoc=async r=>{await call('del',[r.path])};
+const qx=q=>q.col?{col:q.col.path,cons:q.cons.filter(c=>c.f)}:{col:q.path,cons:[]};
+export const getDocs=async q=>{const l=await call('list',[qx(q)]);const docs=l.map(([p,d])=>snap(p,d));return {docs,empty:!docs.length,size:docs.length,forEach:f=>docs.forEach(f)}};
+export const onSnapshot=(q,cb,err)=>{let stop=false,last='';const tick=async()=>{if(stop)return;try{const l=await call('list',[qx(q)]);const j=JSON.stringify(l);if(j!==last){last=j;const docs=l.map(([p,d])=>snap(p,d));cb({docs,empty:!docs.length,size:docs.length,forEach:f=>docs.forEach(f)})}}catch(e){if(err)err(e)}setTimeout(tick,150)};tick();return()=>{stop=true}};
+export const writeBatch=()=>{const ops=[];return{set:(r,d,o)=>ops.push(['set',[r.path,JSON.parse(JSON.stringify(d)),!!(o&&o.merge)]]),update:(r,d)=>ops.push(['set',[r.path,JSON.parse(JSON.stringify(d)),true]]),delete:r=>ops.push(['del',[r.path]]),commit:async()=>{for(const [o,a] of ops)await call(o,a)}}};
