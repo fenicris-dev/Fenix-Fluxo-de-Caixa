@@ -1,0 +1,13 @@
+Fênix | Fluxo de Caixa — v2.8 (09/12/2026)
+
+v2.8: todos os planos juntos, receitas do plano em 3 modos (só vinculados por padrão), alerta de meta do dia por horário, menu em seções. v2.7: meta de receita e faturamento necessário, variáveis acima do estimado, comparar prazos e planos, gráfico do saldo. v2.6: Planos e ponto de equilíbrio. v2.5: cobertura do caixa, pagar fatura, limite compartilhado, importar fatura, contratos, estimado × real. v2.4: tipos de cartão (crédito, débito, vale), apelido e finalidade, distribuição da dívida atual, próximos vencimentos e qual cartão usar. v2.3: limite do cartão (limite, vencimento, melhor dia, dívida atual). v2.2: bandeira do cartão e correção do quadro claro no tema escuro. v2.1: corrige texto amarelo ilegível no tema escuro. v2.0: Empréstimo no cartão. v1.9: instalável no Android (PWA) e offline.
+Para publicar (GitHub Pages), coloque JUNTOS na raiz do repositório:
+  index.html            (renomeie fenix-fluxo-de-caixa-v2.8.html)
+  manifest.webmanifest
+  sw.js
+  Icon/                 (icon-192, icon-512, icon-maskable-512, apple-touch-icon, favicon-64)
+Exige https. Na primeira abertura é preciso internet (guarda o app e o Fênix Core); depois abre offline.
+Android/Chrome: menu ⋮ > Instalar app. iPhone/Safari: Compartilhar > Adicionar à Tela de Início.
+Ao publicar versão nova, o sw.js muda de versão sozinho (cache fenix-fluxo-de-caixa-v2.8).
+
+Arquivos: app (.html), manual (.pdf/.md), changelog (.md), manifest.webmanifest, sw.js, Icon/, zip com tudo.
