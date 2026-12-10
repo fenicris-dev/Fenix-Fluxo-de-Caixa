@@ -1,5 +1,5 @@
-/* Fênix | Fluxo de Caixa — service worker (v2.8): o app abre e funciona sem internet. */
-var CACHE = 'fenix-fluxo-de-caixa-v2.8';
+/* Fênix | Fluxo de Caixa — service worker (v2.9): o app abre e funciona sem internet. */
+var CACHE = 'fenix-fluxo-de-caixa-v2.9';
 var CASCA = ['./', './index.html', './manifest.webmanifest', './Icon/icon-192.png', './Icon/icon-512.png', './Icon/icon-maskable-512.png', './Icon/apple-touch-icon.png', './Icon/favicon-64.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return Promise.all(CASCA.map(function (u) { return c.add(u).catch(function () {}); })); }).then(function () { return self.skipWaiting(); }));
