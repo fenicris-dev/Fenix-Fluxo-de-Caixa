@@ -1,0 +1,15 @@
+Fênix | Fluxo de Caixa — v3.0 (10/12/2026)
+
+v3.0: caixinhas (reservam saldo sem tirar da conta), saldo livre, fundo de reserva em meses de custo, aposentadoria (N salários, valor nominal), caixa de impostos, divisão de recebimentos, patrimônio e teste sem receita; versão dos dados 3 (atualize todos os aparelhos juntos; confira o firestore.rules para as tabelas caixinhas e caixinha_movs). v2.9: vários aparelhos (pagamentos simultâneos somados, aviso Conferir, versão dos dados, pendências e Sincronizar agora), apagar dados em dois níveis com backup e propagação, excluir conta limpa a nuvem. v2.8: todos os planos juntos, receitas do plano em 3 modos (só vinculados por padrão), alerta de meta do dia por horário, menu em seções. v2.7: meta de receita e faturamento necessário, variáveis acima do estimado, comparar prazos e planos, gráfico do saldo. v2.6: Planos e ponto de equilíbrio. v2.5: cobertura do caixa, pagar fatura, limite compartilhado, importar fatura, contratos, estimado × real. v2.4: tipos de cartão (crédito, débito, vale), apelido e finalidade, distribuição da dívida atual, próximos vencimentos e qual cartão usar. v2.3: limite do cartão (limite, vencimento, melhor dia, dívida atual). v2.2: bandeira do cartão e correção do quadro claro no tema escuro. v2.1: corrige texto amarelo ilegível no tema escuro. v2.0: Empréstimo no cartão. v1.9: instalável no Android (PWA) e offline.
+Para publicar (GitHub Pages), coloque JUNTOS na raiz do repositório:
+  index.html            (renomeie fenix-fluxo-de-caixa-v3.0.html)
+  manifest.webmanifest
+  sw.js
+  Icon/                 (icon-192, icon-512, icon-maskable-512, apple-touch-icon, favicon-64)
+Exige https. Na primeira abertura é preciso internet (guarda o app e o Fênix Core); depois abre offline.
+Android/Chrome: menu ⋮ > Instalar app. iPhone/Safari: Compartilhar > Adicionar à Tela de Início.
+Ao publicar versão nova, o sw.js muda de versão sozinho (cache fenix-fluxo-de-caixa-v3.0).
+
+Arquivos: app (.html), manual (.pdf/.md), changelog (.md), manifest.webmanifest, sw.js, Icon/, zip com tudo.
+
+ATENÇÃO v2.9: o documento único "base" da nuvem deixou de ser usado (agora é dados_app). Abra primeiro o aparelho com os dados mais completos e atualize todos os aparelhos juntos. Confira se o firestore.rules aceita as tabelas dados_app e planos.
