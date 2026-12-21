@@ -1,19 +1,20 @@
-Fênix | Fluxo de Caixa — v3.7 (20/12/2026)
+Fênix | Fluxo de Caixa — v3.8 (21/12/2026)
 
 v3.2: caixinha dentro de uma conta (saldo livre por conta), receber/transferir direto para caixinha, mover entre caixinhas e bancos, Investimentos (ouro, dólar, cripto, FIIs, renda fixa; onde está cada ativo), patrimônio total; versão dos dados 4 (atualize todos os aparelhos juntos; confira o firestore.rules para as tabelas ativos e inv_movs). v3.1: quitar dívidas (bola de neve x avalanche), relatório mensal imprimível, extrato ao contrário, avisos das caixinhas, mesclagem de planos/vales. v3.0: caixinhas (reservam saldo sem tirar da conta), saldo livre, fundo de reserva em meses de custo, aposentadoria (N salários, valor nominal), caixa de impostos, divisão de recebimentos, patrimônio e teste sem receita; versão dos dados 3 (atualize todos os aparelhos juntos; confira o firestore.rules para as tabelas caixinhas e caixinha_movs). v2.9: vários aparelhos (pagamentos simultâneos somados, aviso Conferir, versão dos dados, pendências e Sincronizar agora), apagar dados em dois níveis com backup e propagação, excluir conta limpa a nuvem. v2.8: todos os planos juntos, receitas do plano em 3 modos (só vinculados por padrão), alerta de meta do dia por horário, menu em seções. v2.7: meta de receita e faturamento necessário, variáveis acima do estimado, comparar prazos e planos, gráfico do saldo. v2.6: Planos e ponto de equilíbrio. v2.5: cobertura do caixa, pagar fatura, limite compartilhado, importar fatura, contratos, estimado × real. v2.4: tipos de cartão (crédito, débito, vale), apelido e finalidade, distribuição da dívida atual, próximos vencimentos e qual cartão usar. v2.3: limite do cartão (limite, vencimento, melhor dia, dívida atual). v2.2: bandeira do cartão e correção do quadro claro no tema escuro. v2.1: corrige texto amarelo ilegível no tema escuro. v2.0: Empréstimo no cartão. v1.9: instalável no Android (PWA) e offline.
 v3.3: Atualizar cotações numa tela só, cotação pela internet (opcional, desligada), moeda estrangeira (cotado em dólar), evolução, alocação-alvo, Ganhos do ano (apoio, não é o cálculo oficial) e Pessoal/Empresa. Esquema de dados 5: atualize todos os aparelhos juntos.
 v3.4: rendimento programado, meta de patrimônio, retiradas da empresa no relatório, escopo do plano editável, restaurar backup com comparação. Esquema de dados 6: atualize todos os aparelhos juntos.
 v3.5: Maiores parcelamentos (cartões de crédito, com parcelas que faltam e mês de quitação) e compromissos fora do cartão acima de um valor mensal configurável (aluguel, financiamento). Sem mudança no esquema de dados.
 v3.6: E se eu quitar? (simulador por parcelamento), projeção de parcelas dos próximos 12 meses, orçamento por categoria com avisos, aviso de parcelamento acabando, listas de contas filtradas pela visão Pessoal/Empresa. Sem mudança no esquema de dados.
+v3.8: "Contabilizar a partir de" (lançamentos de meses anteriores ficam como informativos, com aviso) e dica de pagamento parcial de fatura. Sem mudança no esquema de dados.
 v3.7: cartão com limite, em uso e disponível que se calculam entre si; lançar várias compras parceladas de uma vez. Sem mudança no esquema de dados.
 Para publicar (GitHub Pages), coloque JUNTOS na raiz do repositório:
-  index.html            (renomeie fenix-fluxo-de-caixa-v3.7.html)
+  index.html            (renomeie fenix-fluxo-de-caixa-v3.8.html)
   manifest.webmanifest
   sw.js
   Icon/                 (icon-192, icon-512, icon-maskable-512, apple-touch-icon, favicon-64)
 Exige https. Na primeira abertura é preciso internet (guarda o app e o Fênix Core); depois abre offline.
 Android/Chrome: menu ⋮ > Instalar app. iPhone/Safari: Compartilhar > Adicionar à Tela de Início.
-Ao publicar versão nova, o sw.js muda de versão sozinho (cache fenix-fluxo-de-caixa-v3.7).
+Ao publicar versão nova, o sw.js muda de versão sozinho (cache fenix-fluxo-de-caixa-v3.8).
 
 Arquivos: app (.html), manual (.pdf/.md), changelog (.md), manifest.webmanifest, sw.js, Icon/, zip com tudo.
 
